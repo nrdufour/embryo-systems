@@ -212,3 +212,10 @@ The flake's dev shell, loaded by direnv, carries every tool, and `just` lists th
 The code is under the MIT license ([LICENSE](LICENSE)). The polycopié,
 its text, figures and code listings, is François Bouillé's: this
 repository quotes and cites it, page by page, and does not reproduce it.
+
+Most of the code was written by large language models under human
+direction; the design decisions, the documentation and every departure
+from the print recorded in [docs/adt81.md](docs/adt81.md) and
+[docs/hbds.md](docs/hbds.md) are the author's. Where a part has no human
+author, its copyright has no holder and the grant above has nothing to
+rest on there. No third-party code is knowingly reproduced.
